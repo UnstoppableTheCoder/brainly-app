@@ -104,16 +104,16 @@ const ShareModal = ({ modalId }: { modalId: string }) => {
     <div>
       <dialog
         id={modalId}
-        className="modal absolute m-auto modal-box px-8 pt-5 pb-10 rounded-lg w-xl shadow-md shadow-blue-300 dark:bg-gray-800 dark:shadow-blue-400"
+        className="modal absolute m-auto w-[min(94vw,560px)] rounded-[24px] border border-[#e7ebe5] bg-white px-6 pb-7 pt-6 text-[#26332c] shadow-[0_24px_80px_-30px_rgba(20,40,28,.35)] backdrop:bg-[#17211e]/35 dark:border-gray-700 dark:bg-[#19221e] dark:text-white sm:px-8"
       >
-        <div className="space-y-10 ">
-          <h3 className="text-center mt-5 text-3xl font-bold bg-linear-to-r from-blue-500 to-cyan-500 text-transparent bg-clip-text">
-            Share Your Second Brain
+        <div className="space-y-7">
+          <h3 className="text-center text-2xl font-semibold tracking-[-.04em] text-[#1c2922] dark:text-white">
+            Share your library
           </h3>
 
           <div className="modal-action absolute top-3 right-3">
             <form method="dialog">
-              <button className="btn rounded-md text-blue-500 hover:font-bold dark:text-white hover:scale-105 text-2xl cursor-pointer transition-colors duration-200 ease-in-out border-none">
+              <button aria-label="Close dialog" className="grid size-9 place-items-center rounded-xl text-[#718078] transition hover:bg-[#eff3ee] hover:text-[#176b4a] dark:text-gray-300 dark:hover:bg-gray-800">
                 <X />
               </button>
             </form>
@@ -123,31 +123,28 @@ const ShareModal = ({ modalId }: { modalId: string }) => {
             {link === "" ? (
               <button
                 onClick={handleCreateShareLink}
-                className="bg-linear-to-r from-blue-500 to-cyan-500 text-lg rounded-lg py-2 text-white text-semibold hover:from-cyan-500 hover:to-blue-500 transition-all duration-200 ease-in cursor-pointer"
+                className="rounded-xl bg-[#176b4a] py-3 text-sm font-semibold text-white transition hover:bg-[#12583c]"
               >
                 Create Share Link
               </button>
             ) : (
               <div className="space-y-3">
-                <p className="text-2xl dark:text-white font-bold text-blue-500">
-                  Your Link:
+                <p className="text-sm font-medium text-[#76827a] dark:text-gray-400">
+                  Anyone with this link can view your saved collection.
                 </p>
-                <div className="flex justify-between text-white gap-3">
-                  <p className="flex-1 overflow-hidden flex justify-between bg-linear-to-r from-blue-500 to-cyan-500 rounded-lg px-3 py-2 text-white text-semibold">
-                    <span className="w-[90%] overflow-hidden">{link}</span>
-                    <span
-                      onClick={handleCopyLink}
-                      className="flex cursor-pointer hover:scale-105 duration-200 ease-in-out"
-                    >
-                      {isCopying ? <CheckLine /> : <Copy />}
-                    </span>
-                  </p>
+                <div className="flex flex-col gap-3 sm:flex-row">
+                  <div className="flex min-w-0 flex-1 items-center gap-2 rounded-xl border border-[#dfe5de] bg-[#f7f9f6] px-3 py-2.5 dark:border-gray-700 dark:bg-[#141c18]">
+                    <span className="min-w-0 flex-1 truncate text-sm text-[#657269] dark:text-gray-300">{link}</span>
+                    <button aria-label="Copy share link" onClick={handleCopyLink} className="grid size-8 shrink-0 place-items-center rounded-lg text-[#176b4a] hover:bg-white dark:text-emerald-300 dark:hover:bg-gray-800">
+                      {isCopying ? <CheckLine size={17}/> : <Copy size={17}/>}
+                    </button>
+                  </div>
 
                   <div className="modal-action">
                     <form method="dialog">
                       <button
                         onClick={handleShareLinkDelete}
-                        className="px-3 py-2 bg-red-500 rounded-lg cursor-pointer"
+                        className="rounded-xl border border-rose-200 px-4 py-2.5 text-sm font-semibold text-rose-600 transition hover:bg-rose-50 dark:border-rose-900 dark:hover:bg-rose-950/40"
                       >
                         Delete
                       </button>

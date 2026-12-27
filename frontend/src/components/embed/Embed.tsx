@@ -25,7 +25,7 @@ const Embed = ({ linkType, link }: { linkType: string; link: string }) => {
   };
 
   return (
-    <div className="dark:bg-gray-800 bg-white">{embed(linkType, link)}</div>
+    <div>{embed(linkType, link)}</div>
   );
 };
 

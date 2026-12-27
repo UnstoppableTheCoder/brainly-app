@@ -1,68 +1,25 @@
-import { ListCollapse } from "lucide-react";
-import { useState } from "react";
+import { BookOpen, FileText, Layers3, Link2, Play, Radio } from "lucide-react";
 import useContents from "../../contexts/content/useContents";
 import type { Options } from "../../types/components/content/Sidebar.type";
 
 const SideBar = () => {
-  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const { filter, setFilter } = useContents();
-
-  const options: Options = [
-    { label: "All", value: "all" },
-    { label: "Youtube", value: "youtube" },
-    { label: "Twitter", value: "twitter" },
-    { label: "Documents", value: "document" },
-    { label: "Articles", value: "article" },
-    { label: "Other", value: "other" },
+  const options: (Options[number] & { icon: typeof Layers3 })[] = [
+    { label: "Everything", value: "all", icon: Layers3 },
+    { label: "YouTube", value: "youtube", icon: Play },
+    { label: "Twitter / X", value: "twitter", icon: Radio },
+    { label: "Documents", value: "document", icon: FileText },
+    { label: "Articles", value: "article", icon: BookOpen },
+    { label: "Other links", value: "other", icon: Link2 },
   ];
-
-  const sidebarOptionStyle =
-    "bg-gray-200 w-full text-center py-3 rounded-lg text-xl hover:bg-gray-300 transition-colors duration-200 cursor-pointer text-white bg-linear-to-r from-cyan-500 to-blue-500 hover:to-cyan-500 hover:from-blue-500";
-
-  const handleSidebarCollapse = () => {
-    setIsSidebarOpen((prev) => !prev);
-  };
-
-  return (
-    <div
-      className={`fixed top-16 -left-5 ${
-        isSidebarOpen ? "w-64 bottom-0 p-5 left-0" : "w-min"
-      } z-10 bg-white dark:bg-gray-800 px-5  py-3 rounded-lg shadow-md shadow-gray-300 dark:shadow-blue-400 flex flex-col items-center justify-start gap-y-3 transition-all duration-100`}
-    >
-      <div
-        onClick={handleSidebarCollapse}
-        className="self-end cursor-pointer text-blue-600"
-      >
-        <ListCollapse className="size-7" />
-      </div>
-      <div
-        className={`${
-          isSidebarOpen
-            ? "flex flex-col items-center justify-start gap-y-3"
-            : "hidden"
-        } w-full`}
-      >
-        <div className="text-3xl self-start font-bold bg-linear-to-r from-cyan-500 to-blue-500 text-transparent bg-clip-text">
-          Your List
-        </div>
-        {options.map(({ label, value }, index) => (
-          <div
-            key={index}
-            className={`${sidebarOptionStyle} ${
-              filter === value &&
-              "scale-105 font-bold text-xl transition duration-100 "
-            }`}
-            onClick={() => {
-              setFilter(value);
-              handleSidebarCollapse();
-            }}
-          >
-            {label}
-          </div>
-        ))}
-      </div>
-    </div>
-  );
+  return <aside className="shrink-0 lg:w-[218px]">
+    <div className="mb-2 px-1 text-[11px] font-semibold uppercase tracking-[.15em] text-[#9aa39c] lg:mb-3">Your library</div>
+    <nav aria-label="Filter saved content" className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
+      {options.map(({ label, value, icon: Icon }) => <button key={value} onClick={() => setFilter(value)} aria-pressed={filter === value} className={`flex shrink-0 items-center gap-3 rounded-xl px-3.5 py-2.5 text-left text-sm font-medium transition ${filter === value ? "bg-[#e4f0e8] text-[#176b4a] dark:bg-emerald-950/70 dark:text-emerald-300" : "text-[#66736b] hover:bg-white hover:text-[#26372e] dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100"}`}>
+        <Icon size={17} strokeWidth={1.8}/><span>{label}</span>
+      </button>)}
+    </nav>
+  </aside>;
 };
 
 export default SideBar;

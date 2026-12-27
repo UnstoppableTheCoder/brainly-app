@@ -29735,3 +29735,170 @@
 2025-12-30 00:09:26 info: CORS: Allowed origin: http://localhost:5173
 2025-12-30 00:09:26 info: CORS: Allowed origin: http://localhost:5173
 2025-12-30 00:13:48 info: Received exit signal. Closing server gracefully...
+2026-12-27 10:04:37 info: ✅ MongoDB connected: localhost
+2026-12-27 10:04:37 info: 📦 Database: brainly-db
+2026-12-27 10:04:37 info: 🚀 Server started and listening at http://localhost:3000
+2026-12-27 10:08:18 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:08:18 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:08:34 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:08:34 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:14 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:14 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:14 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:09:14 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:09:15 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:09:17 warn: Verification email failed to send
+2026-12-27 10:09:17 info: User registered successfully
+2026-12-27 10:09:41 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:41 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:41 warn: Failed login attempt - invalid password
+2026-12-27 10:09:51 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:51 info: User logged in successfully
+2026-12-27 10:09:51 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:51 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:51 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:09:51 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:10:18 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:10:18 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:10:18 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:10:18 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:10:19 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:10:21 warn: Verification email failed to send
+2026-12-27 10:10:21 info: Verification email sent successfully
+2026-12-27 10:17:11 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:17:11 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:36 info: ✅ MongoDB connected: localhost
+2026-12-27 10:19:36 info: 📦 Database: brainly-db
+2026-12-27 10:19:36 info: 🚀 Server started and listening at http://localhost:3000
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:19:57 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:22:44 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:22:44 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:22:44 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:22:44 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:22:49 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:22:49 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:08 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:08 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:10 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:32 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:32 info: User logged out
+2026-12-27 10:23:53 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:53 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:58 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:58 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:23:58 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:23:59 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:24:00 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:49:04 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:04 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:04 info: User logged in successfully
+2026-12-27 10:49:04 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:04 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:04 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:04 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:13 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:49:13 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:50:01 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:50:01 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:50:18 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:50:45 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:51:09 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 10:51:39 info: CORS: Allowed origin: http://localhost:5173
+2026-12-27 11:00:36 info: Received exit signal. Closing server gracefully...

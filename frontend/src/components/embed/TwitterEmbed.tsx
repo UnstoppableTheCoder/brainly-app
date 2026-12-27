@@ -8,7 +8,7 @@ const TwitterEmbed = ({ link }: { link: string }) => {
   }, []);
 
   return (
-    <div className="h-56 overflow-hidden flex items-center justify-center">
+    <div className="flex min-h-48 items-center justify-center overflow-hidden rounded-xl border border-[#edf0eb] bg-white px-3 dark:border-gray-700 dark:bg-[#141c18]">
       {link.includes("twitter.com") ? (
         <>
           <blockquote className="twitter-tweet">
@@ -23,13 +23,12 @@ const TwitterEmbed = ({ link }: { link: string }) => {
       ) : (
         <>
           <div className="w-full h-56 rounded-lg flex justify-center items-center flex-col gap-y-2">
-            <p className="bg-linear-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent text-5xl font-bold">
-              Invalid Link Type
-            </p>
+            <p className="text-base font-semibold text-[#536158] dark:text-gray-200">This link could not be embedded.</p>
             <a
               href={link}
-              className="text-blue-500 text-lg hover:underline transition-all duration-100"
+              className="text-sm font-medium text-[#176b4a] hover:underline dark:text-emerald-300"
               target="_blank"
+              rel="noreferrer"
             >
               Click here to visit the page
             </a>

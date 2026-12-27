@@ -1,23 +1,24 @@
 const YouTubeEmbed = ({ link }: { link: string }) => {
   return (
-    <div className="flex-1 hover:scale-101 duration-300 transition-all">
+    <div className="overflow-hidden rounded-xl border border-[#edf0eb] bg-[#f5f7f3] dark:border-gray-700 dark:bg-[#141c18]">
       {link.includes("youtube.com") ? (
         <iframe
-          className="w-full h-56 rounded-lg"
+          className="aspect-video w-full"
           // src="https://www.youtube.com/embed/-uY0KP7K2Fw"
           src={link}
           title="YouTube video player"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
         ></iframe>
       ) : (
-        <div className="w-full h-56 rounded-lg flex justify-center items-center flex-col gap-y-2">
-          <p className="bg-linear-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent text-5xl font-bold">
-            Invalid Link Type
-          </p>
+        <div className="flex min-h-48 w-full flex-col items-center justify-center gap-2 px-4 text-center">
+          <p className="text-base font-semibold text-[#536158] dark:text-gray-200">This link could not be embedded.</p>
           <a
             href={link}
-            className="text-blue-500 text-lg hover:underline transition-all duration-100"
+            className="text-sm font-medium text-[#176b4a] hover:underline dark:text-emerald-300"
             target="_blank"
+            rel="noreferrer"
           >
             Click here to visit the page
           </a>

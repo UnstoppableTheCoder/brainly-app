@@ -19,24 +19,24 @@ const AuthPage = () => {
   const isSigningUp = pathname === "/signup";
 
   return (
-    <div className="flex justify-center mt-56 w-full">
-      <div className="flex flex-col gap-y-5 items-center shadow-md shadow-blue-200 dark:shadow-blue-500 rounded-lg p-5 w-xl ">
+      <div className="mx-auto flex w-full max-w-lg flex-1 items-center justify-center px-5 py-12">
+      <div className="flex w-full flex-col items-center gap-6 rounded-3xl border border-[#e7ebe5] bg-white p-6 shadow-[0_18px_60px_-30px_rgba(28,52,39,.25)] dark:border-gray-700 dark:bg-[#19221e] sm:p-8">
+        <div className="text-center">
+          <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300">Welcome to Brainly</p>
+          <h1 className="mt-2 text-3xl font-semibold tracking-[-.04em] text-[#1c2922] dark:text-white">Keep your good finds close</h1>
+        </div>
         {/* Toggle Buttons */}
-        <div className="text-lg font-bold flex bg-linear-to-r from-blue-500 hover:from-cyan-500 to-cyan-500 hover:to-blue-500  rounded-full py-2 px-4 transition-colors duration-500 ease-in-out">
+        <div className="flex rounded-xl bg-[#f2f5f1] p-1 text-sm font-semibold dark:bg-gray-800">
           <NavLink to={"/signup"}>
             <button
-              className={`cursor-pointer ${
-                isSigningUp && "bg-linear-to-r"
-              } from-cyan-400 to-blue-400 text-white w-30 rounded-full py-2`}
+              className={`w-28 rounded-lg py-2.5 transition ${isSigningUp ? "bg-white text-[#176b4a] shadow-sm dark:bg-[#27332c] dark:text-emerald-300" : "text-[#7c877f] hover:text-[#26332c] dark:text-gray-400 dark:hover:text-white"}`}
             >
               Sign up
             </button>
           </NavLink>
           <NavLink to={"/login"}>
             <button
-              className={`cursor-pointer ${
-                !isSigningUp && "bg-linear-to-r"
-              } from-cyan-400 to-blue-400 text-white w-30 rounded-full py-2`}
+              className={`w-28 rounded-lg py-2.5 transition ${!isSigningUp ? "bg-white text-[#176b4a] shadow-sm dark:bg-[#27332c] dark:text-emerald-300" : "text-[#7c877f] hover:text-[#26332c] dark:text-gray-400 dark:hover:text-white"}`}
             >
               Log in
             </button>

@@ -18,10 +18,10 @@ const ProfileModal = ({ modalId }: { modalId: string }) => {
     <div>
       <dialog
         id={modalId}
-        className="modal absolute m-auto modal-box p-5 rounded-lg w-xl shadow-md shadow-blue-300 dark:bg-gray-800 dark:shadow-blue-400"
+        className="modal absolute m-auto w-[min(94vw,480px)] rounded-[24px] border border-[#e7ebe5] bg-white p-6 text-[#26332c] shadow-[0_24px_80px_-30px_rgba(20,40,28,.35)] backdrop:bg-[#17211e]/35 dark:border-gray-700 dark:bg-[#19221e] dark:text-white sm:p-8"
       >
         <div className="space-y-5">
-          <h3 className="text-center text-3xl font-bold bg-linear-to-r from-blue-500 to-cyan-500 text-transparent bg-clip-text">
+          <h3 className="text-center text-2xl font-semibold tracking-[-.04em] text-[#1c2922] dark:text-white">
             Change Your Password
           </h3>
           <div className="flex flex-col gap-y-3">

@@ -17,7 +17,7 @@ export const NavbarIcon = ({
     >
       <span>{children}</span>
       {open && (
-        <p className="w-max absolute -bottom-8 pointer-events-none bg-linear-to-r from-blue-500 to-cyan-500 px-3 py-1 text-sm text-white rounded-lg">
+        <p className="pointer-events-none absolute -bottom-9 z-40 w-max rounded-lg border border-[#e7ebe5] bg-white px-3 py-1.5 text-xs font-medium text-[#435148] shadow-md dark:border-gray-700 dark:bg-[#202b24] dark:text-gray-100">
           {tooltip}
         </p>
       )}

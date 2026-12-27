@@ -6,6 +6,7 @@ import { useNavigate } from "react-router";
 import axios from "axios";
 
 const AuthProvider = ({ children }: { children: ReactNode }) => {
+  const [user, setUser] = useState({});
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
   const navigate = useNavigate();
@@ -25,6 +26,7 @@ const AuthProvider = ({ children }: { children: ReactNode }) => {
         const result = await response.json();
 
         if (result.success) {
+          setUser(result.data.user);
           setIsLoggedIn(true);
         } else {
           setIsLoggedIn(false);
@@ -71,7 +73,7 @@ const AuthProvider = ({ children }: { children: ReactNode }) => {
 
   return (
     <AuthContext.Provider
-      value={{ isLoggedIn, setIsLoggedIn, isLoading, logout }}
+      value={{ user, isLoggedIn, setIsLoggedIn, isLoading, logout }}
     >
       {children}
     </AuthContext.Provider>

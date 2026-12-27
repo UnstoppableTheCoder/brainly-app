@@ -24,9 +24,9 @@ export default function TagsInput({
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    document.querySelector("body")?.addEventListener("click", () => {
-      setEditingTagId("");
-    });
+    const closeEditor = () => setEditingTagId("");
+    document.body.addEventListener("click", closeEditor);
+    return () => document.body.removeEventListener("click", closeEditor);
   }, []);
 
   const handleInputChange = (e: ChangeEvent<HTMLInputElement>) => {
@@ -37,9 +37,12 @@ export default function TagsInput({
 
   const handleInputKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter" || e.key === ",") {
+      e.preventDefault();
+      const nextTag = tag.trim();
+      if (!nextTag) return;
       setContentPayload((prev) => ({
         ...prev,
-        tags: [...prev.tags, { _id: uuidv4(), tag }],
+        tags: [...prev.tags, { _id: uuidv4(), tag: nextTag }],
       }));
       setTag("");
     } else if (e.key === "Backspace" && !tag) {
@@ -64,8 +67,7 @@ export default function TagsInput({
   ) => {
     if (e.key === "Enter" || e.key === ",") {
       setContentPayload((prev) => {
-        prev.tags[index].tag = editedTag;
-        return prev;
+        return prev.map((tag, tagIndex) => tagIndex === index ? { ...tag, tag: editedTag.trim() } : tag);
       });
       setEditedTag("");
       inputRef.current!.focus();
@@ -86,15 +88,15 @@ export default function TagsInput({
   };
 
   return (
-    <div className="flex flex-wrap gap-2 border rounded-lg border-gray-300 p-3 shadow hover:shadow-md">
+    <div className="flex min-h-12 flex-wrap items-center gap-2 rounded-xl border border-[#dfe5de] bg-[#fbfcfa] p-3 transition focus-within:border-[#6aa181] focus-within:ring-4 focus-within:ring-emerald-800/10 dark:border-gray-700 dark:bg-[#141c18]">
       {/* Tags */}
       {contentPayload.tags.map((t, index) => (
         <div
           key={String(t._id)}
-          className={`bg-linear-to-r from-blue-500 to-cyan-500 rounded-md px-2 py-1 text-white flex gap-2 ${
+          className={`flex items-center gap-1 rounded-full bg-[#e8f2ea] px-2.5 py-1 text-xs text-[#426b50] dark:bg-emerald-950 dark:text-emerald-300 ${
             editingTagId === t._id
-              ? "border-2 border-blue-600!"
-              : "border-2 border-blue-300"
+              ? "border border-[#80a88a]"
+              : "border border-transparent"
           }`}
         >
           <input
@@ -103,15 +105,10 @@ export default function TagsInput({
             onChange={handleTagChange}
             onKeyDown={(e) => handleTagKeyDown(e, index)}
             onClick={(e) => handleTagInputClick(e, String(t._id), t.tag)}
-            className={`field-sizing-content outline-none`}
+            className="field-sizing-content min-w-4 bg-transparent outline-none"
           />
 
-          <span
-            onClick={() => handleTagDelete(String(t._id))}
-            className="cursor-pointer hover:scale-105 duration-100 ease-in-out"
-          >
-            X
-          </span>
+          <button type="button" aria-label={`Remove ${t.tag} tag`} onClick={() => handleTagDelete(String(t._id))} className="cursor-pointer rounded-full px-1 text-[#72907a] hover:bg-white/70 hover:text-rose-600">×</button>
         </div>
       ))}
 
@@ -119,10 +116,10 @@ export default function TagsInput({
         ref={inputRef}
         type="text"
         value={tag}
-        placeholder="Enter to add a tag"
+        placeholder="Add a tag and press enter"
         onChange={handleInputChange}
         onKeyDown={handleInputKeyDown}
-        className="flex-1 outline-none"
+        className="min-w-32 flex-1 bg-transparent text-sm text-[#26332c] outline-none placeholder:text-[#a0aaa2] dark:text-gray-100"
       />
     </div>
   );

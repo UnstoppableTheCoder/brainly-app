@@ -1,14 +1,5 @@
-const Footer = () => {
-  return (
-    <div className="bg-linear-to-r from-cyan-500 to-blue-500 text-white text-center py-5">
-      <div className="text-3xl font-bold">
-        Made with love by UnstoppableTheCoder
-      </div>
-      <div className="mt-2">
-        © {new Date().getFullYear()} Unstoppable Academy, All rights reserved.
-      </div>
-    </div>
-  );
-};
+const Footer = () => <footer className="border-t border-[#e8ebe5] px-5 py-5 text-center text-xs text-[#929a94] dark:border-gray-800 dark:text-gray-500">
+  <span>Brainly <span className="px-1 text-[#c4cec5]">·</span> Keep the good things close</span>
+</footer>;
 
 export default Footer;

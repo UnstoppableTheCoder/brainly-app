@@ -41,3 +41,102 @@
     at Timeout._onTimeout (G:\Projects\Harkirat\Code\Week - 15\Brainly_By_Me\backend\node_modules\nodemailer\lib\smtp-transport\index.js:190:31)
     at listOnTimeout (node:internal/timers:588:17)
     at process.processTimers (node:internal/timers:523:7)
+2026-12-27 10:09:14 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:09:14 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:09:15 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:10:18 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:10:18 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:10:19 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:23:58 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:23:59 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)
+2026-12-27 10:24:00 error: Error: Invalid sender "Brainly - Your Second Brain"
+    at createEnvelopeError (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:22:17)
+    at checkRefusedAddresses (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:38:15)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:284:38
+    at Mail._processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:333:20)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:258:18
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:349:28)
+    at file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:357:17
+    at Mail._convertDataImages (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:468:20)
+    at Mail._defaultPlugins.compile (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:82:41)
+    at processPlugins (file:///home/vipendra/Desktop/Projects/Projects/Harkirat/Code/Week%20-%2015/Brainly_By_Me/backend/node_modules/nodemailer/dist/esm/mailer/index.js:353:13)

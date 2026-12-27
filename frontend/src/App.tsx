@@ -13,10 +13,8 @@ import { Toaster } from "react-hot-toast";
 import ForgotPassword from "./pages/ForgotPassword";
 import ResetPassword from "./pages/ResetPassword";
 import Footer from "./components/Footer";
+import VerifyEmail from "./pages/VerifyEmail";
 
-// No content message
-// Verify user options
-// Mention verify in profile
 // Enable profile edit
 // Enable multiple share link creation with proper label
 // Add eye option to the password input
@@ -31,18 +29,20 @@ const App = () => {
   useEffect(() => {
     document.documentElement.classList.toggle(
       "dark",
-      localStorage.theme === "dark"
+      localStorage.theme === "dark",
     );
   }, [theme]);
 
   return (
     <>
       <Routes>
+        <Route path="verify/:token" element={<VerifyEmail />} />
+
         <Route element={<Layout />}>
           <Route path="signup" element={<AuthPage />} />
           <Route path="login" element={<AuthPage />} />
           <Route path="forgot-password" element={<ForgotPassword />} />
-          <Route path="reset-password/:hash" element={<ResetPassword />} />
+          <Route path="reset-password/:token" element={<ResetPassword />} />
 
           <Route element={<PagesLayout />}>
             <Route index element={<Home />} />
@@ -54,7 +54,7 @@ const App = () => {
           path="contents/:hash"
           element={
             <ContentsProvider needsLogIn={false}>
-              <div className="dark:bg-gray-800 bg-light min-h-screen flex flex-col">
+              <div className="flex min-h-screen flex-col bg-[#f6f7f3] text-[#17211e] dark:bg-[#141c18] dark:text-gray-100">
                 <Navbar needsLogIn={false} />
                 <Content needsLogIn={false} />
                 <Footer />

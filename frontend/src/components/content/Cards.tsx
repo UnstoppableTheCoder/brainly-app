@@ -1,51 +1,31 @@
+import { BookmarkPlus, Search } from "lucide-react";
 import { useEffect } from "react";
 import useContents from "../../contexts/content/useContents";
 import Card from "./Card";
 import useAuthContext from "../../contexts/auth/useAuthContext";
 
+const filterNames: Record<string, string> = { all: "Everything", youtube: "YouTube", twitter: "Twitter / X", document: "Documents", article: "Articles", other: "Other links" };
+
 const Cards = () => {
   const { filteredContents, setFilter, filter } = useContents();
   const { isLoggedIn } = useAuthContext();
+  useEffect(() => { setFilter("all"); }, []);
+  const handleAddContent = () => (document.getElementById("content_add_modal") as HTMLDialogElement | null)?.showModal();
 
-  useEffect(() => {
-    setFilter("all");
-  }, []);
-
-  const handleAddContent = () => {
-    const element = document.getElementById(
-      "content_add_modal"
-    ) as HTMLDialogElement | null;
-    element?.showModal();
-  };
-
-  const btnsStyle =
-    "flex gap-3 px-10 py-3 text-2xl bg-linear-to-r from-cyan-500 hover:from-blue-500 to-blue-500 hover:to-cyan-500 text-white rounded-lg text-gray-800 hover:text cursor-pointer transition-all duration-300";
-
-  return (
-    <>
-      {filteredContents.length ? (
-        <div className="text-white mt-20 h-min w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-          {/* Card */}
-          {filteredContents.map((content) => (
-            <Card key={String(content._id)} content={content} />
-          ))}
-        </div>
-      ) : (
-        <div className="text-white flex-1 mt-20 w-full flex items-center justify-center flex-col gap-y-8">
-          <h1 className="text-5xl font-bold text-center bg-linear-to-r from-blue-500 to-cyan-500 text-transparent bg-clip-text">
-            {filter === "all"
-              ? "No Content Found"
-              : `No ${filter.toLocaleUpperCase()} Content Found`}
-          </h1>
-          {isLoggedIn && (
-            <button onClick={handleAddContent} className={btnsStyle}>
-              Create Content
-            </button>
-          )}
-        </div>
-      )}
-    </>
-  );
+  return <>
+    <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+      <div><p className="mb-1 text-sm text-[#8a958d]">Your saved collection</p><h1 className="text-3xl font-semibold tracking-[-.045em] text-[#1c2922] dark:text-white">{filterNames[filter] ?? "Your library"}</h1></div>
+      {isLoggedIn && <button onClick={handleAddContent} className="inline-flex items-center gap-2 rounded-xl bg-[#176b4a] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#12583c]"><BookmarkPlus size={17}/> Save a link</button>}
+    </div>
+    {filteredContents.length ? <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+      {filteredContents.map((content) => <Card key={String(content._id)} content={content} />)}
+    </div> : <div className="flex min-h-[330px] flex-col items-center justify-center rounded-2xl border border-dashed border-[#dce2db] bg-white/50 px-5 text-center dark:border-gray-700 dark:bg-gray-900/30">
+      <div className="mb-4 grid size-12 place-items-center rounded-2xl bg-[#e9f2eb] text-[#4f8064] dark:bg-emerald-950 dark:text-emerald-300"><Search size={21}/></div>
+      <h2 className="text-lg font-semibold text-[#26332c] dark:text-gray-100">Nothing here just yet</h2>
+      <p className="mt-2 max-w-sm text-sm leading-6 text-[#87918a]">{filter === "all" ? "Save a useful link, video, or article and it will be waiting here for you." : `Saved ${filterNames[filter]?.toLowerCase() ?? "items"} will show up here.`}</p>
+      {isLoggedIn && <button onClick={handleAddContent} className="mt-5 rounded-xl border border-[#dce7df] bg-white px-4 py-2.5 text-sm font-semibold text-[#176b4a] transition hover:bg-[#f4f8f4] dark:border-gray-700 dark:bg-gray-800 dark:text-emerald-300"><span className="inline-flex items-center gap-2"><BookmarkPlus size={16}/> Save your first link</span></button>}
+    </div>}
+  </>;
 };
 
 export default Cards;

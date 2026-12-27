@@ -61,11 +61,11 @@ export default function ProfileModalBtns({
         {/* if there is a button in form, it will close the modal */}
         <button
           onClick={handleSavePassword}
-          className={`btn mr-5 bg-linear-to-r from-blue-500 to-cyan-500 px-5 py-2 rounded-md text-white cursor-pointer  transition-colors duration-100`}
+          className="rounded-xl bg-[#176b4a] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#12583c]"
         >
           Change Password
         </button>
-        <button className="btn bg-cyan-500 px-5 py-2 rounded-md text-white cursor-pointer transition-colors duration-100">
+        <button className="ml-2 rounded-xl border border-[#dfe5de] px-5 py-2.5 text-sm font-semibold text-[#526057] transition hover:bg-[#f5f7f4] dark:border-gray-700 dark:text-gray-200 dark:hover:bg-gray-800">
           Close
         </button>
       </form>

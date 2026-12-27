@@ -46,18 +46,18 @@ const ForgotPassword = () => {
   };
 
   const inputStyle =
-    "border-2 placeholder:text-blue-400 text-blue-500 rounded-md outline-none border px-2 text-xl py-1 focus:ring-2 focus:ring-cyan-500 focus:border-blue-100";
+    "w-full rounded-xl border border-[#dfe5de] bg-[#fbfcfa] px-3.5 py-3 text-sm text-[#26332c] outline-none transition placeholder:text-[#a0aaa2] focus:border-[#6aa181] focus:ring-4 focus:ring-emerald-800/10 dark:border-gray-700 dark:bg-[#141c18] dark:text-gray-100 dark:placeholder:text-gray-500";
 
   return (
     <div className="flex-1 items-center flex justify-center flex-col">
-      <div className="w-xl px-6">
-        <div className="flex flex-col gap-y-8 items-center shadow-md shadow-blue-200 dark:shadow-blue-500 rounded-lg p-5 w-full">
-          <h1 className="text-3xl font-bold text-center bg-linear-to-r from-blue-500 to-cyan-500 text-transparent bg-clip-text">
+      <div className="w-full max-w-lg px-5">
+        <div className="flex w-full flex-col items-center gap-y-7 rounded-3xl border border-[#e7ebe5] bg-white p-6 shadow-[0_18px_60px_-30px_rgba(28,52,39,.25)] dark:border-gray-700 dark:bg-[#19221e] sm:p-8">
+          <h1 className="text-3xl font-semibold tracking-[-.04em] text-[#1c2922] dark:text-white">
             Forgot Password
           </h1>
           <form
             onSubmit={handleSubmit}
-            className="flex flex-col gap-y-5 w-full"
+            className="flex w-full flex-col gap-y-4"
           >
             <input
               type="email"
@@ -70,11 +70,11 @@ const ForgotPassword = () => {
               <button
                 type="submit"
                 disabled={isLoading}
-                className={`text-lg bg-linear-to-r ${
+                className={`rounded-xl py-3 px-4 text-sm font-semibold text-white transition ${
                   isLoading
-                    ? "from-blue-300 to-cyan-300 cursor-not-allowed"
-                    : "from-blue-500 hover:from-cyan-500 to-cyan-500 hover:to-blue-500"
-                }  py-2 px-4 rounded-md text-white cursor-pointer transition-colors duration-200 ease-in-out`}
+                    ? "cursor-not-allowed bg-[#87aa94]"
+                    : "cursor-pointer bg-[#176b4a] hover:bg-[#12583c]"
+                }`}
               >
                 {isLoading ? "Sending Email..." : "Send Email"}
               </button>
@@ -82,7 +82,7 @@ const ForgotPassword = () => {
                 type="button"
                 disabled={isLoading}
                 onClick={() => navigate("/login")}
-                className={`text-lg bg-linear-to-r py-2 from-cyan-500 hover:from-blue-500 to-blue-500 hover:to-cyan-500 px-4 rounded-md text-white cursor-pointer transition-colors duration-200 ease-in-out`}
+                className="rounded-xl border border-[#dfe5de] bg-white px-4 py-3 text-sm font-semibold text-[#526057] transition hover:bg-[#f5f7f4] dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200"
               >
                 Cancel
               </button>
